@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Controle de contatos</title>
+    <!-- Esta linha referencia o arquivo "bootstrap.min.css" localizado em "~/lib/bootstrap/dist/css/",
+    que é o arquivo de estilos CSS minimizado da biblioteca Bootstrap. Sua função é fornecer estilos
+    pré-definidos para componentes UI responsivos, como grids, botões e navegação. -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <!-- Esta linha referencia o arquivo "site.css" localizado em "~/css/", com append-version para cache busting.
+    Sua função é aplicar estilos personalizados específicos ao site, sobrescrevendo ou complementando os estilos do Bootstrap. -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <!-- Esta linha referencia o arquivo "Controle_contatos.styles.css" localizado em "~/" (raiz do projeto),
+    com append-version para cache busting. Sua função é aplicar estilos gerados ou específicos ao projeto "Controle_contatos",
+    possivelmente compilados de SCSS ou similares. -->
+    <link rel="stylesheet" href="~/Controle_contatos.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3"> 
+            <div class="container-fluid">
+                <!-- Esta linha referencia o controlador "HomeController.cs" (asp-controller="Home") e a ação "Index" nele,
+                que corresponde ao arquivo de view "Index.cshtml" em Views/Home/. Sua função é criar um link para a página
+                inicial do aplicativo, roteando para o método Index no HomeController. -->
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">Controle de contatos</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <!-- Esta linha referencia o controlador "HomeController.cs" (asp-controller="Home") e a ação "Index" nele,
+                            que corresponde ao arquivo de view "Index.cshtml" em Views/Home/. Sua função é criar um link de navegação para
+                            a página inicial. -->
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Página Inicial</a>
+                        </li>
+                        <li class="nav-item">
+                            <!-- Esta linha referencia o controlador "Contato_Controller.cs" (asp-controller="Contato_") e a ação "Index" nele,
+                            que corresponde ao arquivo de view "Index.cshtml" em Views/Contato_/. Sua função é criar um link de navegação para a
+                            lista de contatos. -->
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Contato_" asp-action="Index">Contatos</a> <!-- "asp-controller="Contato_"" faz a ligação entre controller "Contato_" e o index -->
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - Controle de contatos
+        </div>
+    </footer>
+    <!-- Esta linha referencia o arquivo "jquery.min.js" localizado em "~/lib/jquery/dist/", que é o arquivo JavaScript minimizado da biblioteca
+    jQuery. Sua função é fornecer funcionalidades de manipulação DOM, eventos e AJAX, essencial para muitos scripts client-side. -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <!-- Esta linha referencia o arquivo "bootstrap.bundle.min.js" localizado em "~/lib/bootstrap/dist/js/", que é o arquivo JavaScript minimizado
+    do Bootstrap incluindo Popper.js. Sua função é habilitar comportamentos interativos como modals, tooltips e collapses no Bootstrap. -->
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Esta linha referencia o arquivo "site.js" localizado em "~/js/", com append-version para cache busting. Sua função é executar scripts
+    JavaScript personalizados específicos ao site, como eventos ou validações client-side. -->
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

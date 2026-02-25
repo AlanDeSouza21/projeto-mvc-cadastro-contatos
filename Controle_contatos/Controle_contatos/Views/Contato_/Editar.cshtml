@@ -1,0 +1,72 @@
+﻿@model Contato_Model
+@{
+    ViewData["Title"] = "Editar contato";
+    // ↑ Essa linha NÃO referencia diretamente outro arquivo .cshtml
+    // Ela define o valor da chave "Title" no dicionário ViewData.
+    // Esse valor é normalmente usado no arquivo _Layout.cshtml (layout principal)
+    // dentro da tag <title>@ViewData["Title"] - Nome da Aplicação</title>
+    // Referência indireta → _Layout.cshtml (ou outro layout que você esteja usando)
+}
+
+<div class="text-center">
+    <h1 class="display-4">Editar contato</h1>
+</div>
+
+<!-- 
+    ↓↓↓ Referências importantes aqui ↓↓↓
+    O Form Tag Helper gera o atributo action da tag <form> apontando para:
+    /Contato_/Alterar   (ou com rota personalizada se houver)
+-->
+<form asp-controller="Contato_" asp-action="Alterar" method="post">
+
+    <!-- input escondido que passa para o formulário o id correspondente a linha selecionada-->
+    <input type="hidden" asp-for="Id" />
+    <!-- 
+        asp-controller="Contato_"  → referencia o CONTROLLER chamado Contato_Controller 
+        (o nome real da classe é Contato_Controller.cs, sem o sufixo "Controller")
+        
+        asp-action="Alterar"       → referencia o método de ação [HttpPost] Alterar 
+        dentro do arquivo Contato_Controller.cs
+    -->
+    <div class="form-group">
+        <!--
+            asp-for="Nome" → referencia a propriedade pública Nome
+            da classe Contato_Model (definida no topo com ARROBAmodel Contato_Model)
+            → arquivo: Models/Contato_Model.cs (ou pasta equivalente)
+        -->
+        <label for="nome">Nome</label>
+        <input type="text" asp-for="Nome" class="form-control" placeholder="Digite o nome completo">
+        @Html.ValidationMessageFor(x => x.Nome)
+    </div>
+
+    <div class="form-group">
+        <!-- asp-for="Email" → mesma ideia: propriedade Email da classe Contato_Model -->
+        <label for="e-mail">E-mail</label>
+        <input type="text" asp-for="Email" class="form-control" placeholder="Digite o e-mail do contato">
+        @Html.ValidationMessageFor(x => x.Email)
+    </div>
+
+    <div class="form-group">
+        <!-- asp-for="Celular" → propriedade Celular da classe Contato_Model -->
+        <label for="celular">Celular</label>
+        <input type="text" asp-for="Celular" class="form-control" placeholder="Digite o celular completo">
+        @Html.ValidationMessageFor(x => x.Celular)
+    </div>
+
+    <button type="submit" class="btn btn-primary d-block w-100 mt-3">Alterar</button>
+
+    <!-- 
+        ↓↓↓ Mais uma referência importante ↓↓↓
+        Gera link: /Contato_/Index
+    -->
+    <a class="btn btn-secondary d-block w-100 mt-3" 
+       asp-controller="Contato_" 
+       asp-action="Index" 
+       role="button">Voltar</a>
+    <!-- 
+        asp-controller="Contato_" → mesma referência ao Contato_Controller.cs
+        asp-action="Index"        → referencia o método Index (geralmente [HttpGet])
+        dentro de Contato_Controller.cs
+        → arquivo: Controllers/Contato_Controller.cs
+    -->
+</form>

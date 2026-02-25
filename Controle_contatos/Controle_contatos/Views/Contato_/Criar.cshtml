@@ -1,0 +1,49 @@
+﻿@model Contato_Model // Toda vez que é necessário vincular uma model com uma view você deve utilizar @model e model desejada na sequencia  
+@{
+    ViewData["Title"] = "Criar contato";
+}
+<div class="text-center">
+    <h1 class="display-4">Cadastrar contato</h1>
+</div>
+<form asp-controller="Contato_" asp-action="Criar" method="post">
+    <div class="form-group">
+        <label for="nome">Nome</label>
+        <!-- "asp-for="Nome"" rastreia tudo que é escrito pelo usuario -->
+        <input type="text" asp-for="Nome" class="form-control" placeholder="Digite o nome completo">
+        @Html.ValidationMessageFor(x=>x.Nome)
+    </div>
+
+    <div class="form-group">
+        <label for="e-mail">E-mail</label>
+        <!-- "asp-for="Email"" rastreia tudo que é escrito pelo usuario -->
+        <input type="text" asp-for="Email" class="form-control" placeholder="Digite o e-mail do contato">
+        @Html.ValidationMessageFor(x => x.Email)
+    </div>
+
+    <div class="form-group">
+        <label for="celular">Celular</label>
+        <!-- "asp-for="Celular"" rastreia tudo que é escrito pelo usuario -->
+        <input type="text" asp-for="Celular" class="form-control" placeholder="Digite o celular completo">
+        @Html.ValidationMessageFor(x => x.Celular)
+    </div>
+
+    <button type="submit" class="btn btn-primary d-block w-100 mt-3">Adicionar</button>
+
+    <!-- Esta linha cria um link de navegação de volta para a listagem
+         → Referencia: Contato_Controller.cs → método Index()
+         → Renderiza: Views/Contato_/Index.cshtml
+         Função: Permite ao usuário voltar para a página de listagem de contatos sem salvar -->
+    <a class="btn btn-secondary d-block w-100 mt-3" asp-controller="Contato_" asp-action="Index" role="button">Voltar</a>
+    <!-- asp-controller="" é a pasta do arquivo html e asp-action="" é o arquivo html -->
+</form>
+
+
+<!--
+OBS:
+O formulário ainda não está completo para envio de dados
+Atualmente o <form> não tem:
+method="post"
+asp-action="Criar" (ou o nome da action que vai receber os dados)
+asp-controller="Contato_"
+Html.AntiForgeryToken() (proteção contra CSRF)
+-->

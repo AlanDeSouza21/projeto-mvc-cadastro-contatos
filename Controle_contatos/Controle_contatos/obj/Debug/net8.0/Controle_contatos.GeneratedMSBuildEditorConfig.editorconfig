@@ -1,0 +1,65 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Controle_contatos
+build_property.RootNamespace = Controle_contatos
+build_property.ProjectDir = D:\alan\projetos\c#\projeto AspNet\aula 02 - sistema de cadastro de contratos\sistema de cadastro de contratos\Controle_contatos\Controle_contatos\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = true
+build_property.MSBuildProjectDirectory = D:\alan\projetos\c#\projeto AspNet\aula 02 - sistema de cadastro de contratos\sistema de cadastro de contratos\Controle_contatos\Controle_contatos
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Contato_/Confirmar_apagar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGF0b19cQ29uZmlybWFyX2FwYWdhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Contato_/Criar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGF0b19cQ3JpYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Contato_/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGF0b19cRWRpdGFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Contato_/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29udGF0b19cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/alan/projetos/c\#/projeto AspNet/aula 02 - sistema de cadastro de contratos/sistema de cadastro de contratos/Controle_contatos/Controle_contatos/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-1q3au6pnlf

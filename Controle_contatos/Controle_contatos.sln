@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Controle_contatos", "Controle_contatos\Controle_contatos.csproj", "{648DE6E3-A70C-4B50-80C3-8A3B4CEEF37A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{648DE6E3-A70C-4B50-80C3-8A3B4CEEF37A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{648DE6E3-A70C-4B50-80C3-8A3B4CEEF37A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{648DE6E3-A70C-4B50-80C3-8A3B4CEEF37A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{648DE6E3-A70C-4B50-80C3-8A3B4CEEF37A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B759AD0-FD74-4E18-AB31-D441A4F03156}
+	EndGlobalSection
+EndGlobal

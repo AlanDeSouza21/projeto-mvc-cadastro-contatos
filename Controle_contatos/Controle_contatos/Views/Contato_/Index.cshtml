@@ -1,0 +1,82 @@
+﻿@model List<Contato_Model> // pega o valor dos dados inseridos na tabela Contato
+@{
+    ViewData["Title"] = "Listagem de Contatos";
+}
+<div class="text-center">
+    <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+        <!-- Esta linha cria um link para a action "Criar" no controller "Contato_"
+             → Referencia: Contato_Controller.cs → método Criar()
+             → Renderiza: Views/Contato_/Criar.cshtml
+             Função: Leva o usuário para o formulário de criação de novo contato -->
+        <a class="btn btn-primary" role="button" asp-controller="Contato_" asp-action="Criar">Adicionar novo contato</a>
+        <!-- "asp-controller="Contato_"" seleciona para qual controller você fará interação, nesse caso Contato_Controller; "asp-action="Criar"" seleciona para qual view você será direcionado -->
+    </div>
+    @if(TempData["Mensagem_sucesso"] !=null)
+    {
+        <!-- o código abaixo é bootstrap -->
+        <div class="alert alert-success" role="alert">
+
+            <button type="button" class="btn btn-danger btn-sm close-alert" arial-lable="Close">X</button>
+            @TempData["Mensagem_sucesso"]
+        </div>
+    }
+
+    @if(TempData["Mensagem_erro"] !=null)
+    {
+        <!-- o código abaixo é bootstrap -->
+        <div class="alert alert-danger" role="alert">
+            <button type="button" class="btn btn-danger btn-sm close-alert" arial-lable="Close">X</button>
+            @TempData["Mensagem_erro"]
+        </div>
+    }
+
+
+    <h1 class="display-4">Listagem de Contatos</h1>
+    <!-- TABELAS - USO DE BOOTSTRAP -->
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">Nome</th>
+                <th scope="col">E-mail</th>
+                <th scope="col">Celular</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if(Model != null && Model.Any())
+// "@" é usado toda vez que se faz necessário o uso do c# no html, a lógica do código é a seguinte:
+// se a model for diferente de nulo e a model contém alguma informação
+
+            // asp-route-id="@contato.Id" localizado nos botões servem para rastrear o dado mostrado utilizando o id
+            {
+                foreach (Contato_Model contato in Model)
+                {
+
+                    <tr>
+                        <th scope="row">@contato.Id</th>
+                        <td>@contato.Nome</td>
+                        <td>@contato.Email</td>
+                        <td>@contato.Celular</td>
+                        <td>
+                            <!-- BOTÕES -->
+                            <div class="btn-group" role="group" aria-label="Basic example">
+                                <!-- Esta linha cria um link para a action "Editar" no controller "Contato_"
+                                     → Referencia: Contato_Controller.cs → método Editar()
+                                     → Renderiza: Views/Contato_/Editar.cshtml
+                                     Função: Leva para o formulário de edição do contato -->
+                                <a role="button" class="btn btn-primary" asp-route-id="@contato.Id" asp-controller="Contato_" asp-action="Editar">Editar</a>
+                                <!-- Esta linha cria um link para a action "Apagar" no controller "Contato_"
+                                     → Referencia: Contato_Controller.cs → método Apagar()
+                                     → Renderiza: Views/Contato_/Apagar.cshtml
+                                     Função: Leva para a tela de confirmação de exclusão -->
+                                <a role="button" class="btn btn-danger" asp-route-id="@contato.Id" asp-controller="Contato_" asp-action="Confirmar_apagar">Apagar</a>
+                                <!-- as cores nos botões são determinados pelas classes; asp-controller="Contato_" é a pasta do arquivo html e asp-action="Apagar" é o arquivo html -->
+                            </div>
+                        </td>
+                    </tr>
+                    
+                }
+            }
+        </tbody>
+    </table>
+</div>
